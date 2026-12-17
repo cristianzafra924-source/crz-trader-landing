@@ -1,6 +1,19 @@
 {
   "analisis": [
     {
+      "id": "2026-12-17-nasdaq-rebote-en-verde",
+      "fecha": "2026-12-17",
+      "tipo": "diario",
+      "titulo": "Nasdaq | Rebote en verde: ¿recuperación o amago?",
+      "resumen": "Seguimiento del Nasdaq tras el análisis del 20 de noviembre. Revisamos la evolución del precio, los niveles clave y los posibles escenarios de recuperación, junto con el seguimiento de nuestra operativa.",
+      "activos": [
+        "NASDAQ",
+        "S&P 500",
+        "VIX"
+      ],
+      "youtube": "GiYvPRh0kxA"
+    },
+    {
       "id": "2026-11-20-panico-en-el-mercado-nasdaq-y-vix-759b",
       "fecha": "2026-11-20",
       "tipo": "diario",
