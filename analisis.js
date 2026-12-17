@@ -44,7 +44,7 @@
       play.append(el("span", "yt-lite-icon"));
       play.onclick = () => {
         const frame = document.createElement("iframe");
-        frame.src = `https://www.youtube-nocookie.com/embed/${a.youtube}?autoplay=1&rel=0&modestbranding=1`;
+        frame.src = `https://www.youtube-nocookie.com/embed/${a.youtube}?autoplay=1&rel=0&modestbranding=1&cc_load_policy=0`;
         frame.title = a.titulo;
         frame.allow = "accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; fullscreen";
         frame.allowFullscreen = true;
